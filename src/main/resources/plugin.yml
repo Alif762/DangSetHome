@@ -1,31 +1,15 @@
 name: DangSetHome
-version: 1.0.0
+version: 2.0.0
 main: my.dangsethome.DangSetHome
 api-version: "1.20"
-softdepend: [LuckPerms]
 commands:
-  dsethome:
-    description: Set a home
-    usage: /dsethome [name]
-    aliases: [dangsethome]
   dhome:
-    description: Teleport to a home
-    usage: /dhome [name]
-  ddelhome:
-    description: Delete a home
-    usage: /ddelhome <name>
-  dhomes:
-    description: List your homes
-    usage: /dhomes
-  dhomelimit:
-    description: Set the home limit for each rank
-    usage: /dhomelimit <set|remove|list|reload>
+    description: Open the DangCraftSMP homes menu
+    usage: /dhome [home name or number]
 permissions:
-  dangsethome.use:
+  dhome.use:
+    description: Use the homes menu
     default: true
-  dangsethome.admin:
-    description: Manage home limits
+  dhome.admin:
+    description: Reload the config
     default: op
-  dangsethome.unlimited:
-    description: Unlimited homes
-    default: false
